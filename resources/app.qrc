@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>styles/light.qss</file>
+        <file>zip.png</file>
+    </qresource>
+</RCC>
